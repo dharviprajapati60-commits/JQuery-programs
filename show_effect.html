@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show effect program</title>
+    <style>
+        #data{
+            display: none;
+            background:lightcoral;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <script src="jquery.js"></script>
+    <button id="showbtn">show content</button>
+    <div id="data">
+        welcome to jquery
+    </div>
+    <script>
+        $(document).ready(function(){
+            $("#showbtn").click(function(){
+                $("#data").show(1000)
+            })
+        })
+    </script>
+    
+</body>
+</html>
